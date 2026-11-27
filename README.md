@@ -53,4 +53,14 @@
       />
     </td>
   </tr>
+
+  <tr>
+    <td colspan="2">
+      <img
+        src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=orbit"
+        alt="Nintendo Switch Activity"
+        width="100%"
+      />
+    </td>
+  </tr>
 </table>
