@@ -21,19 +21,22 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=github_dark">
-    <img align="top" src="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=default" width="424" alt="GitHub stats and rank for yoanz">
+    <img src="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=default" width="424" alt="GitHub stats and rank for yoanz">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=github_dark">
-    <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=default" width="320" alt="Most Used Languages">
-  </picture>
-</p>
-
-<p>
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img align="top" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxgmmatsnf4dmtwumzjmoaaply&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;bar_color=53b14f&amp;bar_color_cover=false&amp;mode=dark" width="353" alt="Spotify now playing">
-  </a>
-  <a href="https://github.com/Megane14916/nintendo-github-profile">
-    <img align="top" src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=default" width="391" alt="Nintendo Switch play status">
-  </a>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=default" width="320" alt="Most Used Languages">
+  </picture><br>
+  <a href="https://github.com/kittinan/spotify-github-profile"><img
+    align="top"
+    src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxgmmatsnf4dmtwumzjmoaaply&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;bar_color=53b14f&amp;bar_color_cover=false&amp;mode=dark"
+    width="353"
+    alt="Spotify now playing"
+  ></a>
+  <a href="https://github.com/Megane14916/nintendo-github-profile"><img
+    align="top"
+    src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=default"
+    width="391"
+    alt="Nintendo Switch play status"
+  ></a>
 </p>
