@@ -12,7 +12,7 @@
   <img src="https://go-skill-icons.vercel.app/api/icons?i=hono,flask,fastapi,postgres,sqlite,git,github,docker,gcp&amp;theme=dark&amp;perline=9" width="360" alt="Python, Flask, FastAPI, PostgreSQL, SQLite, Git, GitHub, Docker, and Google Cloud">
 </p>
 
-## GitHub Activity
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Megane14916&amp;theme=github_dark">
