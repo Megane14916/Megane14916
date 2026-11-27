@@ -7,8 +7,8 @@
 - Building APIs and backend systems with **Python / Flask / FastAPI**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,nodejs,py&amp;theme=dark&amp;perline=9" width="360" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, Node.js, and Python">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=hono,flask,fastapi,postgres,git,docker,gcp&amp;theme=dark&amp;perline=7" width="279" alt="Hono, Flask, FastAPI, PostgreSQL, Git, Docker, and Google Cloud">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,nodejs&amp;theme=dark&amp;perline=8" width="319" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, and Node.js">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=hono,py,flask,fastapi,postgres,git,docker,gcp&amp;theme=dark&amp;perline=8" width="319" alt="Hono, Python, Flask, FastAPI, PostgreSQL, Git, Docker, and Google Cloud">
 </p>
 
 ## Activity
