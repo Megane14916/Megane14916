@@ -57,7 +57,7 @@
   <tr>
     <td colspan="2">
       <img
-        src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=orbit"
+        src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=default"
         alt="Nintendo Switch Activity"
         width="100%"
       />
