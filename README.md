@@ -15,26 +15,26 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Megane14916&amp;theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Megane14916&amp;theme=github" width="748" alt="GitHub contribution overview">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Megane14916&amp;theme=github" width="680" alt="GitHub contribution overview">
 </picture>
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=github_dark">
-    <img src="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=default" width="424" alt="GitHub stats and rank for yoanz">
+    <img src="https://github-readme-stats.vercel.app/api?username=Megane14916&amp;show_icons=true&amp;card_width=437&amp;theme=default" width="385" alt="GitHub stats and rank for yoanz">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=github_dark">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=default" width="320" alt="Most Used Languages">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megane14916&amp;layout=compact&amp;card_width=280&amp;theme=default" width="290" alt="Most Used Languages">
   </picture><br>
   <a href="https://github.com/kittinan/spotify-github-profile"><img
     src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxgmmatsnf4dmtwumzjmoaaply&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;bar_color=53b14f&amp;bar_color_cover=false&amp;mode=dark"
-    width="353"
+    width="321"
     alt="Spotify now playing"
   ></a>
   <a href="https://github.com/Megane14916/nintendo-github-profile"><img
     src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=default"
-    width="391"
+    width="354"
     alt="Nintendo Switch play status"
   ></a>
 </p>
