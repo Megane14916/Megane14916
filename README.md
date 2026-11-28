@@ -7,6 +7,13 @@
 - Building APIs and backend systems with **Python / Flask / FastAPI**
 
 <p>
+<a href="https://github.com/Megane14916/nintendo-github-profile"><img
+  src="https://nintendo-github-presence.yoanz.workers.dev/card.svg?style=default"
+  width="354"
+  alt="Nintendo Switch play status"
+></a></p>
+
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,nodejs&amp;theme=dark&amp;perline=8" width="319" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, and Node.js">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=hono,py,flask,fastapi,postgres,git,docker,gcp&amp;theme=dark&amp;perline=8" width="319" alt="Hono, Python, Flask, FastAPI, PostgreSQL, Git, Docker, and Google Cloud">
 </p>
